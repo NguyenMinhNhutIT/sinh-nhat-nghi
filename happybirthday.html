@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chúc mừng sinh nhật Phương Nghi</title>
+<meta name="claude:search" content="Trang chúc mừng sinh nhật Phương Nghi bằng tiếng Việt. Mở hộp quà, ngắm pháo hoa, nghe nhạc, thổi nến bánh kem và bốc lời chúc. Nền trời đêm tím với ánh vàng và hồng.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sky:#1b1040;--deep:#3a1c5c;--ink:#fff6ea;--gold:#ffd36b;--pink:#ff6fa5;--mint:#7ce0d3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(var(--sky),var(--deep)) fixed var(--sky);color:var(--ink);font-family:'Be Vietnam Pro',system-ui,sans-serif;text-align:center;line-height:1.6;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+section{min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px;gap:22px}
+h1,h2{font-family:'Dancing Script',cursive;margin:0;line-height:1.25}
+h1{font-size:clamp(3.6rem,17vw,9rem);color:var(--gold);text-shadow:0 0 30px #ffb34799}
+h2{font-size:clamp(2rem,8vw,3.2rem)}
+p{margin:0;max-width:32em}
+button{font:600 1rem 'Be Vietnam Pro',sans-serif;border:0;border-radius:99px;padding:14px 28px;background:var(--pink);color:#2a0b22;cursor:pointer}
+button:focus-visible{outline:3px solid var(--mint);outline-offset:4px}
+#gate{position:fixed;inset:0;z-index:5;background:var(--sky);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;padding:20px}
+.gift{width:150px;height:120px;background:var(--pink);position:relative;border-radius:8px;animation:wig 1.8s infinite}
+.gift:before{content:"";position:absolute;left:-10px;right:-10px;top:-28px;height:32px;background:#ff8bb8;border-radius:6px}
+.gift:after{content:"";position:absolute;left:62px;width:26px;top:-28px;bottom:0;background:var(--gold)}
+.gift i{position:absolute;z-index:1;top:-58px;left:35px;width:40px;height:30px;border:9px solid var(--gold);border-radius:50% 50% 0 50%}
+.gift i+i{left:75px;border-radius:50% 50% 50% 0}
+@keyframes wig{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-7deg)}80%{transform:rotate(7deg)}90%{transform:rotate(-4deg)}}
+.cake{position:relative;width:260px;height:230px;cursor:pointer;background:none;padding:0;border-radius:12px}
+.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:14px 14px 6px 6px;background:linear-gradient(var(--ink) 18px,var(--pink) 18px)}
+.t1{bottom:0;width:250px;height:80px}.t2{bottom:80px;width:180px;height:70px;background:linear-gradient(var(--ink) 16px,var(--mint) 16px)}
+.candle{position:absolute;bottom:150px;width:12px;height:46px;border-radius:4px;background:repeating-linear-gradient(45deg,var(--gold) 0 6px,#fff 6px 12px)}
+.candle:after{content:"";position:absolute;top:-26px;left:-3px;width:18px;height:26px;border-radius:50% 50% 45% 45%;background:radial-gradient(circle at 50% 70%,#fff,#ffb000 55%,#ff5a1f);box-shadow:0 0 24px 8px #ffb00077;animation:f .25s infinite alternate}
+@keyframes f{to{transform:scale(.85,1.12) rotate(4deg)}}
+.out .candle:after{display:none}
+#wish{font-size:1.15rem;min-height:5em}
+.balloon{position:fixed;bottom:-120px;width:48px;height:60px;border-radius:50%;z-index:1;pointer-events:none;animation:up linear forwards;opacity:.85}
+.balloon:after{content:"";position:absolute;top:60px;left:23px;width:1px;height:50px;background:#fff8}
+@keyframes up{to{transform:translateY(-130vh) rotate(12deg)}}
+@media (prefers-reduced-motion:reduce){.gift,.candle:after{animation:none}.balloon{display:none}}
+.flags{display:flex;justify-content:center;width:100%;border-top:3px solid var(--ink)}
+.flags span{flex:1;max-width:56px;height:62px;background:var(--gold);clip-path:polygon(0 0,100% 0,50% 100%)}
+.flags span:nth-child(3n+2){background:var(--pink)}.flags span:nth-child(3n){background:var(--mint)}
+.deco{position:fixed;pointer-events:none;z-index:1;animation:tw 2.4s infinite alternate}
+@keyframes tw{from{opacity:.2;transform:translateY(8px) scale(.8)}to{opacity:.9;transform:translateY(-8px) scale(1.1)}}
+.big{font-size:3rem;letter-spacing:.2em}
+.letter{background:var(--ink);color:#3a1c5c;border-radius:6px;padding:32px 24px;max-width:520px;text-align:left;transform:rotate(-1.5deg);box-shadow:0 0 0 8px var(--pink)}
+.letter p{margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;width:100%;max-width:640px}
+.grid div{border:2px dashed var(--gold);border-radius:20px;padding:18px 10px;font-weight:600}
+.grid b{display:block;font-size:2.6rem}
+@media (prefers-reduced-motion:reduce){.deco{animation:none}}
+h1{background:linear-gradient(100deg,#b8862b,#ffe9a8,#ffc14d,#fff6d5,#b8862b);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 18px #ffb34788);animation:foil 4s linear infinite;padding:0 .15em}
+@keyframes foil{to{background-position:-250% 0}}
+.grid div,.letter{backdrop-filter:blur(10px)}
+.grid div{border:1px solid #fff3;background:#ffffff14;box-shadow:0 12px 40px #0006,inset 0 1px #fff4}
+.letter{background:#ffffff14;color:var(--ink);border:1px solid var(--gold);border-radius:24px;transform:none;box-shadow:0 0 60px #ff6fa544}
+#intro{position:fixed;inset:0;z-index:6;width:100%;height:100%;background:#12092e;transition:opacity 1s;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="gate">
+  <div class="gift"><i></i><i></i></div>
+  <h2>Phương Nghi ơi, có quà nè!</h2>
+  <button id="open">Mở quà (nhớ bật loa)</button>
+</div>
+<canvas id="c"></canvas>
+<main>
+<section>
+  <h2>Chúc mừng sinh nhật</h2>
+  <h1>Phương Nghi</h1>
+  <p>Hôm nay cả bầu trời bắn pháo hoa vì một người rất đặc biệt. Chạm vào bất cứ đâu để bắn thêm nha, rồi kéo xuống còn bánh kem đó.</p>
+</section>
+<section>
+  <h2>Thư gửi Nghi</h2>
+  <div class="letter"><p>Nghi thân mến,</p><p>Thêm một tuổi mới, chúc Nghi có thêm thật nhiều niềm vui, thêm những người thương mình và thêm can đảm để làm điều mình thích.</p><p>Có ngày mệt cũng không sao, cứ nghỉ một chút. Nghi đã làm tốt lắm rồi.</p><p>Sinh nhật thật hạnh phúc nha! 💖</p></div>
+</section>
+<section>
+  <h2>Quà cho tuổi mới</h2>
+  <div class="grid"><div><b>🌸</b>Luôn xinh tươi</div><div><b>🍀</b>Thật nhiều may mắn</div><div><b>💪</b>Sức khỏe dồi dào</div><div><b>💰</b>Ví lúc nào cũng đầy</div><div><b>📚</b>Học đâu hiểu đó</div><div><b>🧋</b>Trà sữa không lo béo</div></div>
+</section>
+<section>
+  <h2 id="ct">Ước đi rồi thổi nến</h2>
+  <button class="cake" id="cake" aria-label="Thổi nến">
+    <span class="tier t1"></span><span class="tier t2"></span>
+    <span class="candle" style="left:80px"></span><span class="candle" style="left:124px"></span><span class="candle" style="left:168px"></span>
+  </button>
+  <p id="cp">Nhắm mắt, ước một điều, rồi chạm vào bánh.</p>
+</section>
+<section>
+  <h2>Hũ lời chúc</h2>
+  <p id="wish" aria-live="polite">Trong hũ có vài lời chúc dành riêng cho Nghi.</p>
+  <button id="draw">Bốc một lời chúc</button>
+  <button id="again" style="background:var(--gold)">Nghe lại bài hát</button>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id),c=$('c'),x=c.getContext('2d'),cols=['#ffd36b','#ff6fa5','#7ce0d3','#fff6ea','#b794ff'],calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let P=[],ac;
+for(let i=0;i<70;i++){const d=document.createElement('span');d.className='deco';const z=1+Math.random()*3;d.style.cssText=`left:${Math.random()*99}%;top:${Math.random()*99}%;width:${z}px;height:${z}px;border-radius:50%;background:#fff;box-shadow:0 0 ${z*4}px ${z}px #ffd36b88;animation-delay:-${Math.random()*4}s`;document.body.append(d)}
+const size=()=>{c.width=innerWidth;c.height=innerHeight};size();addEventListener('resize',size);
+function boom(a,b,n=80){if(calm)return;const col=cols[Math.random()*5|0];for(let i=0;i<n;i++){const t=Math.random()*6.283,s=Math.random()*6+1;P.push({x:a,y:b,vx:Math.cos(t)*s,vy:Math.sin(t)*s,l:1,c:Math.random()<.8?col:'#fff'})}}
+(function loop(){x.clearRect(0,0,c.width,c.height);P=P.filter(p=>p.l>0);for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vy+=.07;p.vx*=.98;p.l-=.013;x.globalAlpha=Math.max(p.l,0);x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,2.6,0,7);x.fill()}requestAnimationFrame(loop)})();
+const rnd=()=>boom(innerWidth*(.1+Math.random()*.8),innerHeight*(.1+Math.random()*.45));
+function show(n){for(let i=0;i<n;i++)setTimeout(rnd,i*350)}
+function balloons(){for(let i=0;i<14;i++){const d=document.createElement('div');d.className='balloon';d.style.cssText=`left:${Math.random()*92}%;background:${cols[i%5]};animation-duration:${7+Math.random()*6}s;animation-delay:${Math.random()*3}s`;document.body.append(d);setTimeout(()=>d.remove(),17000)}}
+let end=0;
+function song(){try{ac=ac||new AudioContext();ac.resume();if(ac.currentTime<end)return;
+const N={g:392,a:440,b:494,C:523,D:587,E:659,F:698,G:784};let t=ac.currentTime+.1;
+for(const s of 'g.75 g.25 a1 g1 C1 b2 g.75 g.25 a1 g1 D1 C2 g.75 g.25 G1 E1 C1 b1 a2 F.75 F.25 E1 C1 D1 C3'.split(' ')){const d=+s.slice(1)*.48,o=ac.createOscillator(),v=ac.createGain();o.type='triangle';o.frequency.value=N[s[0]];v.gain.setValueAtTime(.001,t);v.gain.exponentialRampToValueAtTime(.22,t+.03);v.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(v).connect(ac.destination);o.start(t);o.stop(t+d);t+=d}end=t}catch(e){}}
+function intro(done){if(calm)return done();
+const v=document.createElement('canvas');v.id='intro';document.body.append(v);
+const W=v.width=innerWidth,H=v.height=innerHeight,g=v.getContext('2d'),o=document.createElement('canvas');o.width=W;o.height=H;const q=o.getContext('2d',{willReadFrequently:true});
+let D=Array.from({length:1800},()=>({x:Math.random()*W,y:Math.random()*H,tx:W/2,ty:H/2,c:cols[Math.random()*3|0]})),over=false,T=[];
+function word(lines){q.clearRect(0,0,W,H);const f=s=>q.font=`700 ${s}px 'Dancing Script',cursive`;f(100);const s=Math.min(W*.85*100/Math.max(...lines.map(l=>q.measureText(l).width)),H*.55/lines.length);f(s);q.textAlign='center';q.textBaseline='middle';q.fillStyle='#fff';lines.forEach((l,i)=>q.fillText(l,W/2,H/2+(i-(lines.length-1)/2)*s*1.1));
+const d=q.getImageData(0,0,W,H).data,pt=[];for(let y=0;y<H;y+=4)for(let x0=0;x0<W;x0+=4)if(d[(y*W+x0)*4+3]>128)pt.push([x0,y]);pt.sort(()=>Math.random()-.5);
+D.forEach((p,i)=>{const t=pt.length?pt[i%pt.length]:[W/2,H/2];p.tx=t[0];p.ty=t[1]})}
+function end(){if(over)return;over=true;T.forEach(clearTimeout);v.style.opacity=0;done();setTimeout(()=>v.remove(),1000)}
+(function f(){if(!v.isConnected)return;g.fillStyle='rgba(18,9,46,.35)';g.fillRect(0,0,W,H);for(const p of D){p.x+=(p.tx-p.x)*.09+Math.random()-.5;p.y+=(p.ty-p.y)*.09+Math.random()-.5;g.fillStyle=p.c;g.fillRect(p.x,p.y,2.5,2.5)}requestAnimationFrame(f)})();
+document.fonts.load("700 100px 'Dancing Script'","Phương Nghi").finally(()=>{[['3'],['2'],['1'],['Happy','Birthday'],W<700?['Phương','Nghi']:['Phương Nghi']].forEach((l,i)=>T.push(setTimeout(()=>word(l),[0,900,1800,2700,4800][i])));T.push(setTimeout(end,8500))});
+v.onclick=e=>{e.stopPropagation();end()}}
+$('open').onclick=e=>{e.stopPropagation();$('gate').remove();song();intro(()=>{show(8);balloons()})};
+$('again').onclick=()=>{song();balloons()};
+addEventListener('click',e=>{if(!e.target.closest('button,#gate'))boom(e.clientX,e.clientY)});
+$('cake').onclick=()=>{const k=$('cake'),o=k.classList.toggle('out');$('ct').textContent=o?'Điều ước đã bay lên trời':'Ước đi rồi thổi nến';$('cp').textContent=o?'Mong nó sớm thành sự thật. Chạm lại để thắp nến.':'Nhắm mắt, ước một điều, rồi chạm vào bánh.';if(o){show(6);balloons()}};
+const W=['Tuổi mới cười nhiều đến mỏi má, còn buồn thì quên đường tìm tới.','Chúc Nghi luôn khỏe, ngủ ngon, ăn gì cũng thấy ngon.','Mong mọi nỗ lực của Nghi đều được đền đáp xứng đáng.','Chúc ví luôn đầy, lòng luôn nhẹ, đi đâu cũng gặp người tốt.','Dám mơ thật lớn nha, vì Nghi xứng đáng với điều tuyệt vời.','Mong Nghi luôn được yêu thương như cách Nghi làm người khác vui.'];
+let i=0;$('draw').onclick=()=>{$('wish').textContent=W[i++%W.length];$('draw').textContent='Bốc thêm lời chúc';rnd()};
+</script>
+</body>
+</html>
